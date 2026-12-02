@@ -533,6 +533,20 @@
  },
  {
 	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
+	"JFNPermitNumber": "B01496827-I1-LA",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/1 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "3327846",
+	"Address": "260 POWERS STREET",
+	"CommunityBoardNumber": "301",
+	"LocationBoroughName": "Brooklyn",
+	"Longitude": -73.94033,
+	"Latitude": 40.71256
+ },
+ {
+	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
 	"JFNPermitNumber": "B01431582-I1-LA",
 	"FilingNumber": "I1",
 	"Created On Date": "2026/7/15 12:00:00",
@@ -2185,6 +2199,20 @@
  },
  {
 	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
+	"JFNPermitNumber": "Q01496478-I1-LA",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/1 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "4148763",
+	"Address": "58-20 UTOPIA PARKWAY",
+	"CommunityBoardNumber": "411",
+	"LocationBoroughName": "Queens",
+	"Longitude": -73.79506,
+	"Latitude": 40.74088
+ },
+ {
+	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
 	"JFNPermitNumber": "Q00976192-I1-LA",
 	"FilingNumber": "I1",
 	"Created On Date": "2023/12/12 12:00:00",
@@ -2798,6 +2826,20 @@
 	"LocationBoroughName": "Queens",
 	"Longitude": -73.8111,
 	"Latitude": 40.70755
+ },
+ {
+	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
+	"JFNPermitNumber": "Permit Not Yet Issued",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/1 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "4430638",
+	"Address": "48-20 44 STREET",
+	"CommunityBoardNumber": "402",
+	"LocationBoroughName": "Queens",
+	"Longitude": -73.92196,
+	"Latitude": 40.73866
  },
  {
 	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
@@ -6130,6 +6172,20 @@
 	"LocationBoroughName": "Manhattan",
 	"Longitude": -73.98525,
 	"Latitude": 40.77982
+ },
+ {
+	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
+	"JFNPermitNumber": "M01496488-I1-LA",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/1 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "1031134",
+	"Address": "51 WEST   81 STREET",
+	"CommunityBoardNumber": "107",
+	"LocationBoroughName": "Manhattan",
+	"Longitude": -73.97407,
+	"Latitude": 40.78333
  },
  {
 	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
@@ -18730,6 +18786,20 @@
 	"LocationBoroughName": "Manhattan",
 	"Longitude": -73.96406,
 	"Latitude": 40.75909
+ },
+ {
+	"Item Type Name": "Temporary Oil Tank (above ground)",
+	"JFNPermitNumber": "M01496899-I1-LA",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/1 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "1040139",
+	"Address": "455 EAST   51 STREET",
+	"CommunityBoardNumber": "106",
+	"LocationBoroughName": "Manhattan",
+	"Longitude": -73.9637,
+	"Latitude": 40.7539
  },
  {
 	"Item Type Name": "Temporary Oil Tank (above ground)",
