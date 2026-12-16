@@ -7435,6 +7435,20 @@
  },
  {
 	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
+	"JFNPermitNumber": "M01503583-I1-LA",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/15 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "1048510",
+	"Address": "211 EAST   79 STREET",
+	"CommunityBoardNumber": "108",
+	"LocationBoroughName": "Manhattan",
+	"Longitude": -73.95639,
+	"Latitude": 40.77435
+ },
+ {
+	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
 	"JFNPermitNumber": "M00964404-I1-LA",
 	"FilingNumber": "I1",
 	"Created On Date": "2023/11/17 12:00:00",
