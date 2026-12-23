@@ -8611,6 +8611,20 @@
  },
  {
 	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
+	"JFNPermitNumber": "Permit Not Yet Issued",
+	"FilingNumber": "I1",
+	"Created On Date": "2026/12/22 12:00:00",
+	"Work Type Name": "Oil Work",
+	"Filing Type Name": "New Job Filing",
+	"LocationBIN": "1060920",
+	"Address": "602 ST NICHOLAS AVENUE",
+	"CommunityBoardNumber": "110",
+	"LocationBoroughName": "Manhattan",
+	"Longitude": -73.94606,
+	"Latitude": 40.82059
+ },
+ {
+	"Item Type Name": "Temporary DOB registered oil fired mobile boiler",
 	"JFNPermitNumber": "M01069688-I1-LA",
 	"FilingNumber": "I1",
 	"Created On Date": "2024/6/20 12:00:00",
